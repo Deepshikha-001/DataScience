@@ -117,7 +117,7 @@ This project demonstrates practical implementation of:
 
 ## 👩‍💻 Author
 
-**Your Name**
+**Deepshikha**
 
 Developed as part of my Python and Data Analysis learning journey.
 
